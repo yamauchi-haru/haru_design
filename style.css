@@ -1,0 +1,379 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+body{
+    font-family:"Noto Serif JP", serif;
+    color:#222;
+    max-width:393px;
+    margin:auto;
+}
+
+
+/* ヘッダー */
+.header{
+    background:#f8f2e9;
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:100;
+}
+
+.header__inner{
+    padding:28px 24px 0;
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.header__logo{
+    font-family: "Bodoni Moda", serif;
+}
+
+.header__sub{
+    display:flex;
+    flex-direction:column;
+    font-size:10px;
+    line-height:1.5;
+    letter-spacing:.08em;
+    margin-top:3px;
+    color:#555;
+    font-family: Arial, sans-serif;
+}
+
+.header__line{
+    width:1px;
+    height:22px;
+    background:#555;
+    margin-top:2px;
+    flex-shrink:0;
+}
+
+/* fv */
+.fv{
+    position:relative;
+    overflow:hidden;
+    min-height:100svh;
+    background:#f8f2e9;
+}
+.fv__inner{
+    position:relative;
+    max-width:390px;
+    margin:auto;
+    min-height:100svh;
+}
+.fv__flower{
+    position:absolute;
+    right:-130px;
+    bottom:-40px;
+    width:480px;
+}
+
+
+/* コピー */
+.fv__copy{
+    padding-left:25px;
+    padding-top:100px;
+    position:relative;
+    z-index:10;
+    font-family: "Zen Old Mincho", serif;
+}
+.fv__copy h1{
+    font-size:1.9rem;
+    font-weight:500;
+    line-height:1.5;
+    letter-spacing:.08em;
+}
+.fv__copy p{
+    margin-top:45px;
+    font-size:14px;
+    letter-spacing:.12em;
+    position:relative;
+}
+
+.fv__copy p::before{
+    content:"";
+    position:absolute;
+    left:28px;
+    top:-30px;
+    width:1.3px;
+    height:18px;
+    background:#f5de58;
+}
+
+/* スクロール */
+.fv__scroll{
+    position:absolute;
+    left:38px;
+    bottom:70px;
+    writing-mode:vertical-rl;
+    font-size:10px;
+    letter-spacing:.08em;
+    color:#555;
+    font-family:Arial,sans-serif;
+}
+.fv__scroll-line{
+    position:absolute;
+    left:43px;
+    bottom:20px;
+    width:0.5px;
+    height:45px;
+    background:#555;
+}
+
+/* about */
+.about{
+    background:#f9f4f0;
+    padding:60px 0 30px;
+}
+.about__inner{
+    padding:0 20px;
+    text-align: center;
+}
+/* 見出し */
+.about__ttl{
+    font-family:"Zen Old Mincho", serif;
+    font-size:1.7rem;
+    font-weight:500;
+    line-height:1.7;
+    letter-spacing:.05em;
+    margin-bottom: 20px;
+}
+/* 本文 */
+.about__txt{
+    margin-top:25px;
+}
+.about__note{
+    margin-top:20px;
+    font-size:0.6rem;
+}
+
+/* おすすめ */
+/* 箱 */
+.about__recommend{
+    position:relative;
+    margin-top:40px;
+    padding:20px 20px;
+    border:1px solid #f5de58;
+    border-radius:20px;
+}
+/* タイトル */
+.about__recommend-ttl{
+    text-align:center;
+    font-size:0.85rem;
+    margin-bottom:18px;
+    font-weight: bold;
+}
+/* リスト */
+.about__recommend-list{
+    list-style:none;
+    margin-top:15px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+.about__recommend-list li{
+    position:relative;
+    padding-left:18px;
+    font-size:12px;
+    line-height:1.8;
+    text-align:left;
+}
+/* チェックマーク */
+.about__recommend-list li::before{
+    content:"✓";
+    position:absolute;
+    left:0;
+    top:0;
+    color:#D8B85C;
+}
+/* イラスト */
+.about__recommend-flower{
+    position:absolute;
+    right:18px;
+    bottom:12px;
+    width:60px;
+}
+
+/* flow */
+/* 箱 */
+.flow{
+    background:#fdf5e3;
+    padding:40px 20px;
+    font-family: Arial, sans-serif;
+
+}
+/* 見出し */
+.flow__ttl{
+    text-align:center;
+    font-family:"Zen Old Mincho", serif;
+    font-size:1.7rem;
+    font-weight:500;
+    line-height:1.5;
+}
+/* ４つの並び */
+.flow__step{
+    margin-top:35px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+}
+/* 画像 */
+.flow__item{
+    text-align:center;
+    width:72px;
+}
+.flow__item p{
+    font-size:9px;
+    margin-bottom:8px;
+}
+/* 矢印 */
+.flow__arrow{
+    color:#D8B85C;
+    font-size:18px;
+}
+/* 好きになる */
+.flow__message{
+    font-family: Arial, sans-serif;
+    margin-top:20px;
+    text-align:center;
+    color:#D8B85C;
+    font-size:15px;
+    font-weight: bold;
+    line-height:2;
+    letter-spacing:.08em;
+}
+
+/* 3つのアイコン */
+.flow__merit{
+    margin-top:25px;
+    display:flex;
+    justify-content:space-between;
+}
+.flow__merit-item{
+    width:30%;
+    text-align:center;
+}
+.flow__merit-item img{
+    width:48px;
+    margin:0 auto;
+}
+.flow__merit-item p{
+    margin-top:10px;
+    font-size:11px;
+    line-height:1.6;
+    font-weight:500;
+    font-family: Arial, sans-serif;
+}
+
+/* イメージ例 */
+.example{
+    background:#f9f4f0;
+    padding:60px 0 40px;
+}
+.example__inner{
+    width:100%;
+    padding:0 24px;
+}
+.example__ttl{
+    font-size: 1.9rem;
+    font-family:"Zen Old Mincho", serif;
+    font-weight:500;
+    margin-bottom:40px;
+}
+/* 画像 */
+.example__item{
+    margin-bottom:40px;
+}
+
+.example__label{
+    font-size:12px;
+    text-align:center;
+    margin-bottom:14px;
+}
+
+.example__item img{
+    width:100%;
+    display:block;
+}
+
+/* フッター */
+.cta{
+    background:url("img/footer.png") center center / cover no-repeat;
+    padding:20px 24px;
+    position:relative;
+}
+/* タイトル */
+.cta__ttl{
+    font-family:"Zen Old Mincho", serif;
+    font-size:1.3rem;
+    line-height:1.5;
+    font-weight:500;
+    position:relative;
+    z-index:2;
+}
+/* 黄色線 */
+.cta__line{
+    width:70px;
+    height:2px;
+    background:#d7b35b;
+    margin:20px 0 20px;
+}
+/* インスタボタン */
+.cta__btn{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:0 18px;
+    height:54px;
+    border:1px solid #777;
+    background:rgba(255,255,255,.6);
+    color:#222;
+    text-decoration:none;
+}
+.cta__btn img{
+    width:24px;
+    height:24px;
+    flex-shrink:0;
+}
+/* アカウント */
+.cta__account{
+    flex:1;
+    margin-left:12px;
+    font-size:1.7rem;
+    font-family:"Bodoni Moda", serif;
+}
+/* 矢印 */
+.cta__arrow{
+    font-size:2rem;
+}
+/* 注意文 */
+.cta__note{
+    margin-top:18px;
+    font-size:0.5rem;
+    line-height:1.8;
+    font-family: Arial, sans-serif;
+
+}
+.cta__btn{
+    transition:.3s;
+}
+
+
+/* © */
+.footer{
+    text-align:center;
+    font-size:.6rem;
+    padding:10px 0;
+    background:#f9f4f0;
+    color:#777;
+}
